@@ -1,0 +1,12 @@
+<ivy-module version="2.0">
+  <info organisation="bundledPlugin" module="Git4Idea" revision="233.11799.300+22"/>
+  <configurations>
+    <conf name="default" visibility="public"/>
+  </configurations>
+  <publications>
+    <artifact name="/Users/aziz/.gradle/caches/8.11.1/transforms/eb8e619476388e04ce11194513789091/transformed/ideaIC-2023.3.1-aarch64/plugins/vcs-git" type="directory" conf="default"/>
+  </publications>
+  <dependencies>
+    <dependency org="bundledPlugin" name="com.jetbrains.performancePlugin" rev="233.11799.300+739"/>
+  </dependencies>
+</ivy-module>

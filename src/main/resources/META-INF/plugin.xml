@@ -1,0 +1,28 @@
+<idea-plugin>
+    <id>work.aziz.flutter.actions</id>
+    <name>Flutter Actions</name>
+    <vendor email="azizna65@gmail.com" url="https://aziz.work">Aziz Nur Ariffianto</vendor>
+    <description>Collection for all actions in flutter / melos</description>
+    <depends>com.intellij.modules.platform</depends>
+<!--    <depends>io.flutter</depends>-->
+
+    <extensions defaultExtensionNs="com.intellij">
+        <projectConfigurable
+            parentId="tools"
+            displayName="Flutter Actions"
+            id="work.aziz.flutter.actions.settings.PluginSettingsConfigurable"
+            instance="work.aziz.flutter.actions.settings.PluginSettingsConfigurable"
+            nonDefaultProject="true"/>
+    </extensions>
+
+    <actions>
+        <group id="work.aziz.flutter.actions.actions.DynamicSubMenuActionGroup"
+                class="work.aziz.flutter.actions.actions.DynamicSubMenuActionGroup">
+            <add-to-group group-id="EditorPopupMenu" anchor="first"/>
+        </group>
+
+        <action id="work.aziz.flutter.actions.actions.separator" class="com.intellij.openapi.actionSystem.Separator">
+            <add-to-group group-id="EditorPopupMenu" anchor="after" relative-to-action="work.aziz.flutter.actions.actions.DynamicSubMenuActionGroup"/>
+        </action>
+    </actions>
+</idea-plugin>
