@@ -38,8 +38,8 @@ tasks {
     }
 
     patchPluginXml {
-        sinceBuild.set("253")
-        untilBuild.set("260.*")
+        sinceBuild.set("233")
+        untilBuild.set("")
     }
 
     signPlugin {
